@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO: title and description show up in Google search results -->
+  <title>Volunteer | Headstart Play and Daycare Center (Bukluran)</title>
+  <meta name="description" content="Become a Headstart volunteer. Choose a task and sign up to join our community in Bagong Silangan, Quezon City." />
+  <meta name="theme-color" content="#1546B8" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Social sharing preview -->
+  <meta property="og:title" content="Volunteer | Headstart Play and Daycare Center (Bukluran)" />
+  <meta property="og:description" content="Become a Headstart volunteer. Choose a task and sign up to join our community in Bagong Silangan, Quezon City." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Shared styles (relative path so it works on GitHub Pages / Netlify) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVIGATION (same on every page) ============
+       The link for the current page has class="nav-link active".
+       When you copy this header into a new page, move "active" to that page's link. -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Headstart Play and Daycare Center, go to Home">
+        <img class="brand-logo" src="assets/images/logo.png" alt="" width="64" height="48" />
+        <span class="brand-text">Headstart<small>Bukluran</small></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="volunteer.html" class="nav-link active" aria-current="page">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Get involved</p>
+        <h1>Be part of the Headstart community</h1>
+        <p class="lead">Our community grows stronger with every person who shares their time and kindness.</p>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <h2>Volunteer tasks</h2>
+          <p class="muted">Pick the role that fits you best.</p>
+        </div>
+        <ul class="tasks">
+          <li class="card reveal">
+            <h3>Technical Team</h3>
+            <p>Set up and check the sound system, microphone, projector, and other equipment before and during the event.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Speaker</h3>
+            <p>Has experience as a class reporter, program host, event speaker, and school activity presenter, with confidence in speaking and explaining topics clearly.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Marshals/Ushers</h3>
+            <p>Guide participants, assist with seating, manage the flow of people, and help maintain order during the event.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="signup">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Sign up to volunteer</h2>
+          <p class="muted">Fill up the form if you want to volunteer and check the Events page for other information.</p>
+        </div>
+
+        <!-- Sent to a Google Sheet by js/volunteer.js -->
+        <form id="volunteerForm" class="form-card reveal">
+          <div class="form-group">
+            <label for="volunteerName">Your name</label>
+            <input type="text" id="volunteerName" name="name" placeholder="Enter your full name" autocomplete="name" required />
+          </div>
+
+          <fieldset class="form-group">
+            <legend>Choose your task</legend>
+            <div class="task-options">
+              <label class="task-pill">
+                <input type="radio" name="task" value="Speaker" required />
+                <span>Speaker</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Technical Team" />
+                <span>Technical Team</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Marshals/Ushers" />
+                <span>Marshals/Ushers</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="volunteerExperience">Comment / share your experiences</label>
+            <textarea id="volunteerExperience" name="experience" rows="4" placeholder="Share any relevant experience..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <p><strong>Headstart Play and Daycare Center (Bukluran)</strong><br />Learn, Laugh, Play, and Grow.</p>
+        <p class="footer-small">Road 7 cor. Road 8, Barangay Bagong Silangan, Quezon City<br /><a href="mailto:headstartbukluran@gmail.com">headstartbukluran@gmail.com</a></p>
+      </div>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="volunteer.html">Volunteer</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="container">
+      <p class="footer-small footer-copy">&copy; <span id="year">2026</span> Headstart Community. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/volunteer.js"></script>
+</body>
+</html>
